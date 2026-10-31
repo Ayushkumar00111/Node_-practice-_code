@@ -39,10 +39,6 @@ backend/
 This project is mainly for **learning and practicing backend development**.
 I am continuously adding new features and concepts while improving my understanding of **authentication, middleware, and API design**.
 
-## 🚧 Status
-
-Work in progress – more backend concepts and improvements will be added regularly.
-
 ## 👨‍💻 Author
 
 Ayush Kumar
