@@ -12,7 +12,7 @@ The goal of this project is to strengthen my understanding of backend concepts a
 * Authentication Basics
 * Password Hashing with **bcrypt**
 * Request Body Parsing
-* EJS Template Rendering
+
 
 ## 🛠 Tech Stack
 
