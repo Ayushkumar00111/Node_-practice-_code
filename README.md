@@ -11,7 +11,7 @@ The goal of this project is to strengthen my understanding of backend concepts a
 * Cookies Handling
 * Authentication Basics
 * Password Hashing with **bcrypt**
-* Request Body Parsing
+
 
 
 ## 🛠 Tech Stack
